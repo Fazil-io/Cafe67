@@ -1,0 +1,148 @@
+@import "tailwindcss";
+
+@layer base {
+  body {
+    font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+    background-color: #F4F6EE;
+    color: #1F1E1D;
+    overflow-x: hidden;
+  }
+}
+
+.font-editorial {
+  font-family: 'Newsreader', Georgia, 'Times New Roman', serif;
+}
+
+.font-mono-num {
+  font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, monospace;
+  font-variant-numeric: tabular-nums;
+}
+
+.font-brush {
+  font-family: 'Permanent Marker', cursive, sans-serif;
+}
+
+.font-script {
+  font-family: 'Kaushan Script', cursive, sans-serif;
+}
+
+/* Hide horizontal scrollbar for smooth category strips */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+/* Custom warm scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #EFEAE0;
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(217, 119, 87, 0.35);
+  border-radius: 9999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(217, 119, 87, 0.65);
+}
+
+/* ── Light Jungle Cafe 67 + Claude Editorial Theme ── */
+/* Draws directly from logo colors: sunlit cream (#F7F3E3), soft monstera sage (#EAF2E4), macaw terracotta (#D97757), toucan amber (#E5A93C) */
+.claude-canvas {
+  background-color: #F4F6EE;
+  background-image:
+    radial-gradient(circle at 8% 6%, rgba(61, 122, 56, 0.13) 0%, transparent 40%),
+    radial-gradient(circle at 92% 10%, rgba(217, 119, 87, 0.10) 0%, transparent 36%),
+    radial-gradient(circle at 85% 55%, rgba(61, 122, 56, 0.08) 0%, transparent 44%),
+    radial-gradient(circle at 14% 78%, rgba(229, 169, 60, 0.10) 0%, transparent 42%),
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160' viewBox='0 0 160 160'%3E%3Cg fill='none' stroke='%232D5A27' stroke-opacity='0.055' stroke-width='1.5'%3E%3Cpath d='M30 120 C22 92 38 64 66 56 C62 84 48 108 30 120 Z'/%3E%3Cpath d='M30 120 C42 96 54 76 66 56'/%3E%3Cpath d='M126 42 C136 66 124 94 98 104 C98 78 108 56 126 42 Z'/%3E%3Cpath d='M126 42 C116 64 108 84 98 104'/%3E%3C/g%3E%3C/svg%3E");
+}
+
+.claude-card {
+  background-color: rgba(255, 253, 248, 0.94);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  border: 1px solid #DCE4D3;
+  box-shadow: 0 3px 16px rgba(45, 90, 39, 0.055);
+}
+
+.claude-card-soft {
+  background-color: #EEF3E7;
+  border: 1px solid #D5E0CB;
+}
+
+.claude-cta {
+  background-color: #D97757;
+  color: #FFFFFF;
+}
+.claude-cta:hover {
+  background-color: #C46343;
+}
+
+/* ── Legacy Utility Classes (kept for POS/Admin/Kitchen compatibility) ── */
+.krish-glass {
+  background: rgba(255, 255, 255, 0.05);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  box-shadow: 0 10px 30px -10px rgba(0, 0, 0, 0.7);
+}
+
+.krish-glass-card {
+  background: linear-gradient(145deg, rgba(28, 24, 18, 0.75) 0%, rgba(18, 15, 12, 0.85) 100%);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  box-shadow: 0 12px 32px -8px rgba(0, 0, 0, 0.6);
+}
+
+.krish-glass-gold {
+  background: linear-gradient(135deg, rgba(255, 196, 0, 0.14) 0%, rgba(255, 138, 0, 0.06) 100%);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid rgba(255, 196, 0, 0.35);
+  box-shadow: 0 8px 24px -6px rgba(255, 196, 0, 0.2);
+}
+
+.krish-glass-red {
+  background: linear-gradient(135deg, rgba(225, 29, 46, 0.16) 0%, rgba(185, 28, 28, 0.08) 100%);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid rgba(225, 29, 46, 0.35);
+  box-shadow: 0 8px 24px -6px rgba(225, 29, 46, 0.25);
+}
+
+.krish-glass-drawer {
+  background: rgba(14, 12, 10, 0.94);
+  backdrop-filter: blur(24px);
+  -webkit-backdrop-filter: blur(24px);
+  border-top: 1px solid rgba(255, 255, 255, 0.14);
+  box-shadow: 0 -12px 40px -10px rgba(0, 0, 0, 0.8);
+}
+
+.krish-gradient-gold {
+  background: linear-gradient(135deg, #FFD23F 0%, #FF8A00 100%);
+}
+
+.krish-gradient-red {
+  background: linear-gradient(135deg, #E11D2E 0%, #B91C1C 100%);
+}
+
+.krish-text-gold {
+  background: linear-gradient(135deg, #FFE873 0%, #FFC400 50%, #FF8A00 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.krish-ambient-glow {
+  background:
+    radial-gradient(circle at 15% 10%, rgba(255, 196, 0, 0.10) 0%, transparent 45%),
+    radial-gradient(circle at 85% 25%, rgba(225, 29, 46, 0.08) 0%, transparent 40%),
+    radial-gradient(circle at 50% 80%, rgba(255, 138, 0, 0.06) 0%, transparent 50%),
+    #0B0B0D;
+}

@@ -1,0 +1,19 @@
+{
+  "name": "Jungle Cafe 67 — POS & QR Ordering",
+  "short_name": "Jungle Cafe 67",
+  "description": "Contactless QR Table Ordering, Kitchen Display & Billing Suite for Jungle Cafe 67, Eachanari, Coimbatore",
+  "start_url": "/customer-menu?tableNumber=1",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#F4F6EE",
+  "theme_color": "#F4F6EE",
+  "icons": [
+    {
+      "src": "/jungle_cafe_67_logo.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
